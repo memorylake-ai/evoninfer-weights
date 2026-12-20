@@ -5,3 +5,5 @@
 __pycache__/
 .DS_Store
 weights/
+*.partial
+iq1-research-v1/
