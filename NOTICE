@@ -16,3 +16,7 @@ The first GGUF shard is modified with selected higher-precision tensors
 and refitted expert blocks. recipe.json identifies the source shards,
 tensor choices and affected expert IDs. The n-gram shard is unchanged.
 No DFlash model, client, executable or user data is included.
+
+The offline reconstruction codec in tools/frozen_pack.py is from the
+EvonInfer v0.8.0 source distribution, licensed under Apache-2.0.
+https://github.com/flyinweb/evoninfer/blob/v0.8.0/src/evoninfer/frozen_pack.py

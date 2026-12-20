@@ -1,0 +1,26 @@
+name: Verify and mirror GGUF parts
+on:
+  workflow_dispatch:
+    inputs:
+      shard:
+        type: choice
+        description: Shard to rebuild and verify
+        options: [ngram, expert]
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: mirror-${{ inputs.shard }}
+jobs:
+  mirror:
+    if: github.ref == 'refs/heads/main' && github.repository == 'memorylake-ai/evoninfer-weights'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Check pinned inputs and upload matching parts to the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -u tools/mirror.py "${{ inputs.shard }}"
