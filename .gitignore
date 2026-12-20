@@ -1,0 +1,7 @@
+*.gguf
+*.gguf.part*
+*.evondelta
+*.tmp
+__pycache__/
+.DS_Store
+weights/

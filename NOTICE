@@ -1,0 +1,18 @@
+EvonInfer IQ1 expert refit, research revision 1
+
+Derived from Qwen/Qwen4-35B-A3B and the Unsloth Qwen4-35B-A3B-GGUF
+quantizations. This modified model data is provided under Apache-2.0.
+The upstream LICENSE is included verbatim. No endorsement is implied.
+
+Base model
+https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/c93e56b88723044caa5fb44d752795e41f7a0cc8
+IQ1_S base and IQ2_XXS source
+https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c
+Q4_K_M source
+https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/3260a77d6f04ad2a5b227b1915b6a1d148140fad
+
+Modification by the EvonInfer project
+The first GGUF shard is modified with selected higher-precision tensors
+and refitted expert blocks. recipe.json identifies the source shards,
+tensor choices and affected expert IDs. The n-gram shard is unchanged.
+No DFlash model, client, executable or user data is included.
