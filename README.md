@@ -1,6 +1,10 @@
-# EvonInfer · Qwen4-35B-A3B IQ1 expert refit
+# MemoryLake-Agent-IQ1
 
-An experimental mixed-precision GGUF for local Agent and Code evaluation on Apple silicon. The two GGUF files form **one model**. The delta is optional and intended for people who already have the pinned Unsloth files.
+**Qwen4-35B-A3B · Experimental mixed-precision GGUF for Apple silicon**
+
+In EvonWork 0.9.0, open **Server → Model setup**, select **GGUF UD-IQ1_S**, then select **MemoryLake-Agent-IQ1** under **IQ1 weights**. Original remains the default. The release ID is `iq1-research-v1`. This name does not change the file layout, hashes or model revision.
+
+The two GGUF files form **one model**. The delta is optional and intended for people who already have the pinned Unsloth files.
 
 | File | Bytes | Purpose |
 | --- | ---: | --- |
